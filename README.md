@@ -93,6 +93,8 @@ The source code is private because it belongs to the organisations that use it o
 
 **[Boma](https://github.com/Kgosi-Kamanda/boma-monitor)** checks websites, domains and git repositories, and speaks up only when something needs attention. It spots outages, expiring certificates, changed DNS records, exposed files and work that was never backed up. Built in JavaScript with Node.js and Cloudflare Workers, with an automated test suite.
 
+**[Open the live sample report](https://kgosi-kamanda.github.io/boma-monitor/)** or [read the code](https://github.com/Kgosi-Kamanda/boma-monitor).
+
 ## Tools I use
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="React, Node.js, PostgreSQL, PHP, MySQL, WordPress, n8n, Docker, ClickUp and WhatsApp Cloud" width="100%"></picture>
