@@ -35,6 +35,7 @@ Then see [all the case studies](https://kamanda.co.ke/work/) or [tell me about y
 | --- | --- |
 | Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) |
 | Posting the same thing everywhere by hand | [Social media automation](https://kamanda.co.ke/system-social-automation/) |
+| Running a fleet of hire cars | [Fleet management](#systems-i-have-built) |
 | Taking bookings or payments online | Vehicle booking, under [private work](#selected-private-work) |
 | Collecting customer details in the field | Field activation, under [private work](#selected-private-work) |
 
@@ -71,12 +72,13 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 
 ## Systems I have built
 
-Select a card to read more.
+Cards with an arrow open the full write-up.
 
 <p align="center">
   <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank" width="49%"></picture></a>
   <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya" width="49%"></picture></a>
   <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation" width="49%"></picture></a>
+  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-fleet-dark.svg"><img src="assets/system-fleet-light.svg" alt="Fleet management for a car hire company" width="49%"></picture></a>
 </p>
 
 <details>
@@ -88,6 +90,7 @@ Select a card to read more.
 | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) | Brings WhatsApp, social media, email and app messages into one shared inbox, with a sales pipeline and response-time tracking. | React, Node.js, PostgreSQL |
 | [Stock price feed](https://kamanda.co.ke/system-sibk-nse-feed/) | Checks daily Nairobi Securities Exchange prices, keeps only Shariah-approved shares and publishes them to the bank's website. | WordPress, PHP, MySQL |
 | [Social media automation](https://kamanda.co.ke/system-social-automation/) | Publishes to Instagram, LinkedIn and a blog after one approval, then reports weekly on what worked. | n8n, Docker, ClickUp |
+| Fleet management | Shows which cars go out and come back each day, sets daily and seasonal prices, blocks off-road days and tracks bookings, payments and refunds. Staff run the daily work, but only the owner can send money back. | PHP, WordPress, MySQL |
 
 </details>
 
@@ -135,7 +138,7 @@ Helps sales teams at malls, markets and events record interested customers, then
 <summary><strong>Vehicle booking and payments</strong></summary>
 <br>
 
-Shows which cars are free, prices each hire, takes payment online and gives staff the screens to manage it all.
+Shows customers which cars are free, prices each hire and takes payment online. It is the customer side of the fleet management system above.
 
 **The decision that mattered:** Two people can want the same car in the same minute. The system locks the car while it checks, and if both payments still go through, the second is refunded in full.
 
