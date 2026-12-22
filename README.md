@@ -11,7 +11,7 @@ I am Head of Marketing and Communications at Salaam Microfinance Bank Kenya. My 
 
 ## Systems I have built
 
-Select a card to read the full write-up.
+Select a card to read more.
 
 <p align="center">
   <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank" width="49%"></picture></a>
@@ -41,7 +41,7 @@ The source code is private because it belongs to the organisations that use it o
   <a href="https://kamanda.co.ke/case-adrf/"><img src="assets/work-adrf.svg" alt="Africa Diaspora Revival Fund: corporate identity" title="Africa Diaspora Revival Fund: corporate identity" width="32%"></a>
   <a href="https://kamanda.co.ke/case-elements/"><img src="assets/work-elements.svg" alt="Elements: theatre poster and campaign" title="Elements: theatre poster and campaign" width="32%"></a>
   <a href="https://kamanda.co.ke/case-sprout-live/"><img src="assets/work-sprout-live.svg" alt="Sprout and Live Hope Foundation: brand identity" title="Sprout and Live Hope Foundation: brand identity" width="32%"></a>
-  <a href="https://kamanda.co.ke/case-thinktube/"><img src="assets/work-thinktube.svg" alt="ThinkTube Africa: podcast platform" title="ThinkTube Africa: podcast platform" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-thinktube/"><img src="assets/work-thinktube.svg" alt="ThinkTube Africa: podcast platform, showing its Boomerang podcast" title="ThinkTube Africa: podcast platform, showing its Boomerang podcast" width="32%"></a>
   <a href="https://kamanda.co.ke/case-coruscate/"><img src="assets/work-coruscate.svg" alt="Coruscate Consultancy: brand identity" title="Coruscate Consultancy: brand identity" width="32%"></a>
   <a href="https://kamanda.co.ke/case-uwc/"><img src="assets/work-uwc.svg" alt="United Women's Council: gender advocacy communications" title="United Women's Council: gender advocacy communications" width="32%"></a>
 </p>
@@ -53,7 +53,7 @@ The source code is private because it belongs to the organisations that use it o
 - [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/): corporate identity
 - [Elements](https://kamanda.co.ke/case-elements/): theatre poster and campaign
 - [Sprout and Live Hope Foundation](https://kamanda.co.ke/case-sprout-live/): brand identity
-- [ThinkTube Africa](https://kamanda.co.ke/case-thinktube/): podcast platform
+- [ThinkTube Africa](https://kamanda.co.ke/case-thinktube/): podcast platform, pictured with its show Boomerang
 - [Coruscate Consultancy](https://kamanda.co.ke/case-coruscate/): brand identity
 - [United Women's Council](https://kamanda.co.ke/case-uwc/): gender advocacy communications
 
