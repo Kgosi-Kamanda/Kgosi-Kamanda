@@ -7,7 +7,11 @@
   <a href="https://www.linkedin.com/in/duke-kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
 </p>
 
-I am Head of Marketing and Communications at Salaam Microfinance Bank Kenya. My background is brand identity, interface design and film, and the systems below grew out of that work.
+I am Head of Marketing and Communication Operations at Salaam Microfinance Bank Kenya. My background is brand identity, interface design and film, and the systems below grew out of that work.
+
+## Languages I am proficient in
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="TypeScript, JavaScript, PHP, Python, SQL, HTML and CSS" width="100%"></picture>
 
 ## Systems I have built
 
@@ -30,6 +34,32 @@ Select a card to read more.
 | [Procurement](https://kamanda.co.ke/systems/) | Moves purchase requests, approvals, supplier bids and budget checks off paper. | Full-stack web application |
 | [Stock price feed](https://kamanda.co.ke/system-sibk-nse-feed/) | Checks daily Nairobi Securities Exchange prices, keeps only Shariah-approved shares and publishes them to the bank's website. | WordPress, PHP, MySQL |
 | [Social media automation](https://kamanda.co.ke/system-social-automation/) | Publishes to Instagram, LinkedIn and a blog after one approval, then reports weekly on what worked. | n8n, Docker, ClickUp |
+
+</details>
+
+## Selected private work
+
+These live in private repositories. Client names, data and code are left out, and the artwork is illustrative.
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development" width="99%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking and payments for a car hire company" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations platform for a sports club, pilot build" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-monitoring-dark.svg"><img src="assets/private-monitoring-light.svg" alt="Website and code monitoring tool" width="49%"></picture>
+</p>
+
+<details>
+<summary><strong>What each project does and what it is built with</strong></summary>
+<br>
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| Personal finance platform (in development) | Reads bank and mobile money messages on the user's own phone, keeps a double-entry ledger and tests savings goals against a lean month. | TypeScript, Next.js, Expo, PostgreSQL |
+| Vehicle booking and payments | Shows live availability, prices each hire, takes payment online and gives staff booking screens. | PHP, WordPress, MySQL, Paystack |
+| Club operations platform (pilot build) | Runs classes, attendance, session balances and safeguarding records, with separate access for coaches, families and administrators. | TypeScript, Next.js, PostgreSQL |
+| Billing platform | Issues quotations, invoices and receipts, takes M-Pesa and card payments and produces matching PDF copies. | Python, FastAPI, PostgreSQL |
+| Website and code monitoring | Checks uptime, domain and certificate expiry and exposed secrets, then sends phone alerts. | JavaScript, Node.js, Cloudflare Workers |
 
 </details>
 
