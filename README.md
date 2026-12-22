@@ -19,7 +19,6 @@ Select a card to read more.
 
 <p align="center">
   <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/systems/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-procurement-dark.svg"><img src="assets/system-procurement-light.svg" alt="Procurement system for Salaam Microfinance Bank" width="49%"></picture></a>
   <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya" width="49%"></picture></a>
   <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation" width="49%"></picture></a>
 </p>
@@ -31,7 +30,6 @@ Select a card to read more.
 | System | What it does | Built with |
 | --- | --- | --- |
 | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) | Brings WhatsApp, social media, email and app messages into one shared inbox, with a sales pipeline and response-time tracking. | React, Node.js, PostgreSQL |
-| [Procurement](https://kamanda.co.ke/systems/) | Moves purchase requests, approvals, supplier bids and budget checks off paper. | Full-stack web application |
 | [Stock price feed](https://kamanda.co.ke/system-sibk-nse-feed/) | Checks daily Nairobi Securities Exchange prices, keeps only Shariah-approved shares and publishes them to the bank's website. | WordPress, PHP, MySQL |
 | [Social media automation](https://kamanda.co.ke/system-social-automation/) | Publishes to Instagram, LinkedIn and a blog after one approval, then reports weekly on what worked. | n8n, Docker, ClickUp |
 
