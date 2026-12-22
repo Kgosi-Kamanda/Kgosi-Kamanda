@@ -49,7 +49,7 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 
 1. [Try the live Boma report](https://kgosi-kamanda.github.io/boma-monitor/). It runs in your browser with sample data.
 2. [Read the source](https://github.com/Kgosi-Kamanda/boma-monitor). It is open under the MIT licence.
-3. Open any project under [private work](#selected-private-work) for the main decision behind it.
+3. See the decision behind each project under [private work](#selected-private-work).
 
 </details>
 
@@ -96,103 +96,17 @@ Cards with an arrow open the full write-up.
 
 ## Selected private work
 
-These live in private repositories. Client names, data and code are left out, and the artwork is illustrative.
+These live in private repositories. Client names, data and code are left out, and the artwork is illustrative. The highlighted line on each card is the decision that shaped it.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development" width="99%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation system for sales teams, in development" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking and payments for a car hire company" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat and service desk for a financial services firm" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations platform for a sports club, pilot build" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-portfolio-dark.svg"><img src="assets/private-portfolio-light.svg" alt="Portfolio platform for my own website" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development. Messages never leave the phone." width="99%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation system for sales teams, in development. Keeps working with no signal." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking and payments for a car hire company. No car can be booked twice." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat and service desk for a financial services firm. When unsure, a person answers." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations platform for a sports club, pilot build. Nobody can change their own role." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations. One template for web page and PDF." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-portfolio-dark.svg"><img src="assets/private-portfolio-light.svg" alt="Portfolio platform for my own website. Refuses content with PHP code in it." width="49%"></picture>
 </p>
-
-Open a project for the decision that shaped it.
-
-<details>
-<summary><strong>Personal finance platform (in development)</strong></summary>
-<br>
-
-Reads bank and mobile money messages on the user's own phone, then keeps a proper double-entry ledger of accounts, debts and goals.
-
-**The decision that mattered:** The original message never leaves the phone. Only the transaction details are sent, and the database has no column that could hold the message text.
-
-**Built with:** TypeScript, Next.js, Expo, PostgreSQL
-
-</details>
-
-<details>
-<summary><strong>Field activation system (in development)</strong></summary>
-<br>
-
-Helps sales teams at malls, markets and events record interested customers, then hands each one to a branch to follow up.
-
-**The decision that mattered:** It had to work with no signal. Entries wait safely on the phone and sync later, and nothing can be recorded until the consent wording has been published.
-
-**Built with:** Python, FastAPI, PostgreSQL, offline web app
-
-</details>
-
-<details>
-<summary><strong>Vehicle booking and payments</strong></summary>
-<br>
-
-Shows customers which cars are free, prices each hire and takes payment online. It is the customer side of the fleet management system above.
-
-**The decision that mattered:** Two people can want the same car in the same minute. The system locks the car while it checks, and if both payments still go through, the second is refunded in full.
-
-**Built with:** PHP, WordPress, MySQL, Paystack
-
-</details>
-
-<details>
-<summary><strong>Website chat and service desk</strong></summary>
-<br>
-
-Answers common questions on the website straight away and queues the rest for the right department, with response times tracked.
-
-**The decision that mattered:** The bot replies only when a question matches an approved answer. Anything else goes to a person.
-
-**Built with:** React, Node.js, PostgreSQL
-
-</details>
-
-<details>
-<summary><strong>Club operations platform (pilot build)</strong></summary>
-<br>
-
-Runs classes, attendance, session balances and safeguarding records, with separate access for coaches, families and administrators.
-
-**The decision that mattered:** The rules live in the database, not just on the screens. A full class refuses another swimmer, and nobody can change their own role.
-
-**Built with:** TypeScript, Next.js, PostgreSQL
-
-</details>
-
-<details>
-<summary><strong>Billing platform</strong></summary>
-<br>
-
-Issues quotations, invoices and receipts, and takes M-Pesa and card payments.
-
-**The decision that mattered:** The web page and the PDF come from one template, and a test checks that the key figures match on both.
-
-**Built with:** Python, FastAPI, PostgreSQL
-
-</details>
-
-<details>
-<summary><strong>Portfolio platform</strong></summary>
-<br>
-
-Runs [kamanda.co.ke](https://kamanda.co.ke) on a theme I built by hand, with a plugin that publishes new case studies.
-
-**The decision that mattered:** The plugin refuses any content that contains PHP code, so publishing a page can never run a program on the server.
-
-**Built with:** PHP, WordPress, CSS, JavaScript
-
-</details>
 
 The source code is private because it belongs to the organisations that use it or runs my own operations.
 
