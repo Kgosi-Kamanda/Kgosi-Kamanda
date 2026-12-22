@@ -44,7 +44,6 @@ These live in private repositories. Client names, data and code are left out, an
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking and payments for a car hire company" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations platform for a sports club, pilot build" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-monitoring-dark.svg"><img src="assets/private-monitoring-light.svg" alt="Website and code monitoring tool" width="49%"></picture>
 </p>
 
 <details>
@@ -57,7 +56,6 @@ These live in private repositories. Client names, data and code are left out, an
 | Vehicle booking and payments | Shows live availability, prices each hire, takes payment online and gives staff booking screens. | PHP, WordPress, MySQL, Paystack |
 | Club operations platform (pilot build) | Runs classes, attendance, session balances and safeguarding records, with separate access for coaches, families and administrators. | TypeScript, Next.js, PostgreSQL |
 | Billing platform | Issues quotations, invoices and receipts, takes M-Pesa and card payments and produces matching PDF copies. | Python, FastAPI, PostgreSQL |
-| Website and code monitoring | Checks uptime, domain and certificate expiry and exposed secrets, then sends phone alerts. | JavaScript, Node.js, Cloudflare Workers |
 
 </details>
 
@@ -89,7 +87,11 @@ The source code is private because it belongs to the organisations that use it o
 
 ## Public code
 
-**[Care by KindHeart](https://github.com/Kgosi-Kamanda/carebykindheart.org)**: a website for a home care agency in Spokane County, Washington. Built in HTML and CSS with light and dark modes, a documented design system, search engine markup and touch-friendly controls.
+<p align="center">
+  <a href="https://github.com/Kgosi-Kamanda/boma-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-monitoring-dark.svg"><img src="assets/private-monitoring-light.svg" alt="Website and code monitoring tool" width="49%"></picture></a>
+</p>
+
+**[Boma](https://github.com/Kgosi-Kamanda/boma-monitor)** checks websites, domains and git repositories, and speaks up only when something needs attention. It spots outages, expiring certificates, changed DNS records, exposed files and work that was never backed up. Built in JavaScript with Node.js and Cloudflare Workers, with an automated test suite.
 
 ## Tools I use
 
