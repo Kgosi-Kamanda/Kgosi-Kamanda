@@ -7,11 +7,67 @@
   <a href="https://www.linkedin.com/in/duke-kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
 </p>
 
-I am Head of Marketing and Communication Operations at Salaam Microfinance Bank Kenya. My background is brand identity, interface design and film, and the systems below grew out of that work.
+I design how organisations look, then build the software that runs them. By day I lead marketing and communication operations at Salaam Microfinance Bank Kenya.
 
-## Languages I am proficient in
+## What brings you here?
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="TypeScript, JavaScript, PHP, Python, SQL, HTML and CSS" width="100%"></picture>
+Open the one that fits.
+
+<details>
+<summary><strong>I need a brand people remember</strong></summary>
+<br>
+
+Start with these three:
+
+- [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/), a corporate identity
+- [Elements](https://kamanda.co.ke/case-elements/), a theatre poster and campaign
+- [Sprout and Live Hope Foundation](https://kamanda.co.ke/case-sprout-live/), a brand identity
+
+Then see [all the case studies](https://kamanda.co.ke/work/) or [tell me about yours](https://kamanda.co.ke/#contact).
+
+</details>
+
+<details>
+<summary><strong>I need a system that replaces manual work</strong></summary>
+<br>
+
+| If your problem is | Look at |
+| --- | --- |
+| Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) |
+| Posting the same thing everywhere by hand | [Social media automation](https://kamanda.co.ke/system-social-automation/) |
+| Taking bookings or payments online | Vehicle booking, under [private work](#selected-private-work) |
+| Collecting customer details in the field | Field activation, under [private work](#selected-private-work) |
+
+Then [describe the problem to me](https://kamanda.co.ke/#contact).
+
+</details>
+
+<details>
+<summary><strong>I want to see how you write code</strong></summary>
+<br>
+
+1. [Try the live Boma report](https://kgosi-kamanda.github.io/boma-monitor/). It runs in your browser with sample data.
+2. [Read the source](https://github.com/Kgosi-Kamanda/boma-monitor). It is open under the MIT licence.
+3. Open any project under [private work](#selected-private-work) for the main decision behind it.
+
+</details>
+
+## Try something I built
+
+<a href="https://kgosi-kamanda.github.io/boma-monitor/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-boma-dark.svg"><img src="assets/featured-boma-light.svg" alt="Boma, a tool that checks websites, domains and code. Open the live report." width="100%"></picture></a>
+
+**[Open the live report](https://kgosi-kamanda.github.io/boma-monitor/)** or **[read the code](https://github.com/Kgosi-Kamanda/boma-monitor)**. A boma is the circular fence that keeps a herd safe at night. This one guards websites.
+
+<details>
+<summary><strong>How it avoids crying wolf</strong></summary>
+<br>
+
+- **A site gets a second chance.** Boma tries again before calling a site down.
+- **It reads the page, not just the reply code.** Many hosts answer "OK" for any address, so an exposed file counts only if its content looks real.
+- **A changed DNS record must show up twice.** One odd reply never raises an alert.
+- **A sleeping laptop is not an outage.** Uptime leaves out the hours when nothing was checking.
+
+</details>
 
 ## Systems I have built
 
@@ -41,21 +97,97 @@ These live in private repositories. Client names, data and code are left out, an
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development" width="99%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation system for sales teams, in development" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking and payments for a car hire company" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat and service desk for a financial services firm" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations platform for a sports club, pilot build" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-portfolio-dark.svg"><img src="assets/private-portfolio-light.svg" alt="Portfolio platform for my own website" width="49%"></picture>
 </p>
 
+Open a project for the decision that shaped it.
+
 <details>
-<summary><strong>What each project does and what it is built with</strong></summary>
+<summary><strong>Personal finance platform (in development)</strong></summary>
 <br>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| Personal finance platform (in development) | Reads bank and mobile money messages on the user's own phone, keeps a double-entry ledger and tests savings goals against a lean month. | TypeScript, Next.js, Expo, PostgreSQL |
-| Vehicle booking and payments | Shows live availability, prices each hire, takes payment online and gives staff booking screens. | PHP, WordPress, MySQL, Paystack |
-| Club operations platform (pilot build) | Runs classes, attendance, session balances and safeguarding records, with separate access for coaches, families and administrators. | TypeScript, Next.js, PostgreSQL |
-| Billing platform | Issues quotations, invoices and receipts, takes M-Pesa and card payments and produces matching PDF copies. | Python, FastAPI, PostgreSQL |
+Reads bank and mobile money messages on the user's own phone, then keeps a proper double-entry ledger of accounts, debts and goals.
+
+**The decision that mattered:** The original message never leaves the phone. Only the transaction details are sent, and the database has no column that could hold the message text.
+
+**Built with:** TypeScript, Next.js, Expo, PostgreSQL
+
+</details>
+
+<details>
+<summary><strong>Field activation system (in development)</strong></summary>
+<br>
+
+Helps sales teams at malls, markets and events record interested customers, then hands each one to a branch to follow up.
+
+**The decision that mattered:** It had to work with no signal. Entries wait safely on the phone and sync later, and nothing can be recorded until the consent wording has been published.
+
+**Built with:** Python, FastAPI, PostgreSQL, offline web app
+
+</details>
+
+<details>
+<summary><strong>Vehicle booking and payments</strong></summary>
+<br>
+
+Shows which cars are free, prices each hire, takes payment online and gives staff the screens to manage it all.
+
+**The decision that mattered:** Two people can want the same car in the same minute. The system locks the car while it checks, and if both payments still go through, the second is refunded in full.
+
+**Built with:** PHP, WordPress, MySQL, Paystack
+
+</details>
+
+<details>
+<summary><strong>Website chat and service desk</strong></summary>
+<br>
+
+Answers common questions on the website straight away and queues the rest for the right department, with response times tracked.
+
+**The decision that mattered:** The bot replies only when a question matches an approved answer. Anything else goes to a person.
+
+**Built with:** React, Node.js, PostgreSQL
+
+</details>
+
+<details>
+<summary><strong>Club operations platform (pilot build)</strong></summary>
+<br>
+
+Runs classes, attendance, session balances and safeguarding records, with separate access for coaches, families and administrators.
+
+**The decision that mattered:** The rules live in the database, not just on the screens. A full class refuses another swimmer, and nobody can change their own role.
+
+**Built with:** TypeScript, Next.js, PostgreSQL
+
+</details>
+
+<details>
+<summary><strong>Billing platform</strong></summary>
+<br>
+
+Issues quotations, invoices and receipts, and takes M-Pesa and card payments.
+
+**The decision that mattered:** The web page and the PDF come from one template, and a test checks that the key figures match on both.
+
+**Built with:** Python, FastAPI, PostgreSQL
+
+</details>
+
+<details>
+<summary><strong>Portfolio platform</strong></summary>
+<br>
+
+Runs [kamanda.co.ke](https://kamanda.co.ke) on a theme I built by hand, with a plugin that publishes new case studies.
+
+**The decision that mattered:** The plugin refuses any content that contains PHP code, so publishing a page can never run a program on the server.
+
+**Built with:** PHP, WordPress, CSS, JavaScript
 
 </details>
 
@@ -85,19 +217,9 @@ The source code is private because it belongs to the organisations that use it o
 
 </details>
 
-## Public code
+## Languages and tools
 
-<p align="center">
-  <a href="https://github.com/Kgosi-Kamanda/boma-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-monitoring-dark.svg"><img src="assets/private-monitoring-light.svg" alt="Website and code monitoring tool" width="49%"></picture></a>
-</p>
-
-**[Boma](https://github.com/Kgosi-Kamanda/boma-monitor)** checks websites, domains and git repositories, and speaks up only when something needs attention. It spots outages, expiring certificates, changed DNS records, exposed files and work that was never backed up. Built in JavaScript with Node.js and Cloudflare Workers, with an automated test suite.
-
-**[Open the live sample report](https://kgosi-kamanda.github.io/boma-monitor/)** or [read the code](https://github.com/Kgosi-Kamanda/boma-monitor).
-
-## Tools I use
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="React, Node.js, PostgreSQL, PHP, MySQL, WordPress, n8n, Docker, ClickUp and WhatsApp Cloud" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Languages: TypeScript, JavaScript, PHP, Python, SQL, HTML and CSS. Tools: React, Next.js, Node.js, FastAPI, WhatsApp, WordPress, PostgreSQL, MySQL, Docker, Cloudflare, n8n and ClickUp." width="100%"></picture>
 
 <br>
 
