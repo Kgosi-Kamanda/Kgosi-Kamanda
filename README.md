@@ -1,16 +1,72 @@
-## Hi there 👋
+<a href="https://kamanda.co.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Duke Kamanda, brand and systems architect in Nairobi, Kenya. Let's make them look twice." width="100%"></picture></a>
 
-<!--
-**Kgosi-Kamanda/Kgosi-Kamanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://kamanda.co.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="Portfolio" height="44"></picture></a>
+  <a href="https://kamanda.co.ke/systems/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-systems-dark.svg"><img src="assets/button-systems-light.svg" alt="Systems" height="44"></picture></a>
+  <a href="https://kamanda.co.ke/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-work-dark.svg"><img src="assets/button-work-light.svg" alt="Case studies" height="44"></picture></a>
+  <a href="https://www.linkedin.com/in/duke-kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
+</p>
 
-Here are some ideas to get you started:
+I am Head of Marketing and Communications at Salaam Microfinance Bank Kenya. My background is brand identity, interface design and film, and the systems below grew out of that work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Systems I have built
+
+Select a card to read the full write-up.
+
+<p align="center">
+  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/systems/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-procurement-dark.svg"><img src="assets/system-procurement-light.svg" alt="Procurement system for Salaam Microfinance Bank" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation" width="49%"></picture></a>
+</p>
+
+<details>
+<summary><strong>What each system does and what it is built with</strong></summary>
+<br>
+
+| System | What it does | Built with |
+| --- | --- | --- |
+| [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) | Brings WhatsApp, social media, email and app messages into one shared inbox, with a sales pipeline and response-time tracking. | React, Node.js, PostgreSQL |
+| [Procurement](https://kamanda.co.ke/systems/) | Moves purchase requests, approvals, supplier bids and budget checks off paper. | Full-stack web application |
+| [Stock price feed](https://kamanda.co.ke/system-sibk-nse-feed/) | Checks daily Nairobi Securities Exchange prices, keeps only Shariah-approved shares and publishes them to the bank's website. | WordPress, PHP, MySQL |
+| [Social media automation](https://kamanda.co.ke/system-social-automation/) | Publishes to Instagram, LinkedIn and a blog after one approval, then reports weekly on what worked. | n8n, Docker, ClickUp |
+
+</details>
+
+The source code is private because it belongs to the organisations that use it or runs my own operations.
+
+## Brand and design work
+
+<p align="center">
+  <a href="https://kamanda.co.ke/case-adrf/"><img src="assets/work-adrf.svg" alt="Africa Diaspora Revival Fund: corporate identity" title="Africa Diaspora Revival Fund: corporate identity" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-elements/"><img src="assets/work-elements.svg" alt="Elements: theatre poster and campaign" title="Elements: theatre poster and campaign" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-sprout-live/"><img src="assets/work-sprout-live.svg" alt="Sprout and Live Hope Foundation: brand identity" title="Sprout and Live Hope Foundation: brand identity" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-thinktube/"><img src="assets/work-thinktube.svg" alt="ThinkTube Africa: podcast platform" title="ThinkTube Africa: podcast platform" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-coruscate/"><img src="assets/work-coruscate.svg" alt="Coruscate Consultancy: brand identity" title="Coruscate Consultancy: brand identity" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-uwc/"><img src="assets/work-uwc.svg" alt="United Women's Council: gender advocacy communications" title="United Women's Council: gender advocacy communications" width="32%"></a>
+</p>
+
+<details>
+<summary><strong>Project names and roles</strong></summary>
+<br>
+
+- [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/): corporate identity
+- [Elements](https://kamanda.co.ke/case-elements/): theatre poster and campaign
+- [Sprout and Live Hope Foundation](https://kamanda.co.ke/case-sprout-live/): brand identity
+- [ThinkTube Africa](https://kamanda.co.ke/case-thinktube/): podcast platform
+- [Coruscate Consultancy](https://kamanda.co.ke/case-coruscate/): brand identity
+- [United Women's Council](https://kamanda.co.ke/case-uwc/): gender advocacy communications
+
+</details>
+
+## Public code
+
+**[Care by KindHeart](https://github.com/Kgosi-Kamanda/carebykindheart.org)**: a website for a home care agency in Spokane County, Washington. Built in HTML and CSS with light and dark modes, a documented design system, search engine markup and touch-friendly controls.
+
+## Tools I use
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="React, Node.js, PostgreSQL, PHP, MySQL, WordPress, n8n, Docker, ClickUp and WhatsApp Cloud" width="100%"></picture>
+
+<br>
+
+<a href="https://kamanda.co.ke/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" alt="Tell me what you're building at kamanda.co.ke" width="100%"></picture></a>
