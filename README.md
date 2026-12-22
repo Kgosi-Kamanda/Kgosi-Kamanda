@@ -57,7 +57,7 @@ Then see [all the case studies](https://kamanda.co.ke/work/) or [tell me about y
 | --- | --- |
 | Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) |
 | Posting the same thing everywhere by hand | [Social media automation](https://kamanda.co.ke/system-social-automation/) |
-| Running a fleet of hire cars | [Fleet management](#systems-i-have-built) |
+| Running a fleet of hire cars | [Msafara](https://github.com/Kgosi-Kamanda/msafara-fleet), a demo you can run |
 | Taking bookings or payments online | Vehicle booking, under [private work](#selected-private-work) |
 | Collecting customer details in the field | Field activation, under [private work](#selected-private-work) |
 
@@ -89,6 +89,21 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 - **It reads the page, not just the reply code.** Many hosts answer "OK" for any address, so an exposed file counts only if its content looks real.
 - **A changed DNS record must show up twice.** One odd reply never raises an alert.
 - **A sleeping laptop is not an outage.** Uptime leaves out the hours when nothing was checking.
+
+</details>
+
+<a href="https://github.com/Kgosi-Kamanda/msafara-fleet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-msafara-dark.svg"><img src="assets/featured-msafara-light.svg" alt="Msafara, a fleet board for a car hire office, with bookings, handovers, insurance and service reminders." width="100%"></picture></a>
+
+**[Read the code](https://github.com/Kgosi-Kamanda/msafara-fleet)**. Msafara is Swahili for a convoy. The cars and customers are invented.
+
+<details>
+<summary><strong>What it refuses to do</strong></summary>
+<br>
+
+- **Book the same car twice.** It also keeps three hours between hires for cleaning.
+- **Send out a car whose insurance ends first.** It checks at booking and again at handover.
+- **Promise a car that is late back.** It also warns you about the next customer.
+- **Let staff refund money.** Only the owner can.
 
 </details>
 
