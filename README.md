@@ -9,6 +9,28 @@
 
 I design how organisations look, then build the software that runs them. By day I lead marketing and communication operations at Salaam Microfinance Bank Kenya.
 
+## Results in numbers
+
+<p align="center">
+  <a href="https://kamanda.co.ke/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-search-dark.svg"><img src="assets/result-search-light.svg" alt="Up 40%: organic search traffic in 12 months for Salaam Microfinance Bank" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/case-thinktube/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-ranking-dark.svg"><img src="assets/result-ranking-light.svg" alt="Number 1 in Google for the target episode searches of ThinkTube Africa" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-branches-dark.svg"><img src="assets/result-branches-light.svg" alt="4 bank branches answering customers from one messaging system" width="49%"></picture></a>
+  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-tests-dark.svg"><img src="assets/result-tests-light.svg" alt="More than 700 automated tests across five projects" width="49%"></picture></a>
+</p>
+
+<details>
+<summary><strong>Where these numbers come from</strong></summary>
+<br>
+
+| Number | Source |
+| --- | --- |
+| +40% search traffic | Growth over 12 months, from [my case studies](https://kamanda.co.ke/work/) |
+| #1 ranking | Google Search Console, from the [ThinkTube case study](https://kamanda.co.ke/case-thinktube/) |
+| 4 branches | The [customer messaging system](https://kamanda.co.ke/system-salaam-crm/), in daily use |
+| 700+ tests | Counted in the code of five projects, December 2026 |
+
+</details>
+
 ## What brings you here?
 
 Open the one that fits.
@@ -75,10 +97,10 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 Cards with an arrow open the full write-up.
 
 <p align="center">
-  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation" width="49%"></picture></a>
-  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-fleet-dark.svg"><img src="assets/system-fleet-light.svg" alt="Fleet management for a car hire company" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank. 8+ separate apps became one inbox." width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya. Rejects price jumps over 30%." width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation. 15 workflows, one approval." width="49%"></picture></a>
+  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-fleet-dark.svg"><img src="assets/system-fleet-light.svg" alt="Fleet management for a car hire company. Only the owner can refund." width="49%"></picture></a>
 </p>
 
 <details>
@@ -110,6 +132,12 @@ These live in private repositories. Client names, data and code are left out, an
 
 The source code is private because it belongs to the organisations that use it or runs my own operations.
 
+## GitHub activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="My GitHub contributions over the last 12 months, week by week. Updated every Monday." width="100%"></picture>
+
+This panel redraws itself every Monday, and [the script is here](scripts/activity.mjs).
+
 ## Brand and design work
 
 <p align="center">
@@ -125,12 +153,12 @@ The source code is private because it belongs to the organisations that use it o
 <summary><strong>Project names and roles</strong></summary>
 <br>
 
-- [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/): corporate identity
+- [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/): corporate identity for a family of seven ventures
 - [Elements](https://kamanda.co.ke/case-elements/): theatre poster and campaign
 - [Sprout and Live Hope Foundation](https://kamanda.co.ke/case-sprout-live/): brand identity
-- [ThinkTube Africa](https://kamanda.co.ke/case-thinktube/): podcast platform, pictured with its show Boomerang
+- [ThinkTube Africa](https://kamanda.co.ke/case-thinktube/): podcast platform with more than six live-streamed events, pictured with its show Boomerang
 - [Coruscate Consultancy](https://kamanda.co.ke/case-coruscate/): brand identity
-- [United Women's Council](https://kamanda.co.ke/case-uwc/): gender advocacy communications
+- [United Women's Council](https://kamanda.co.ke/case-uwc/): gender advocacy communications over three years
 
 </details>
 
