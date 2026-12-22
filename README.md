@@ -57,7 +57,7 @@ Then see [all the case studies](https://kamanda.co.ke/work/) or [tell me about y
 | --- | --- |
 | Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) |
 | Posting the same thing everywhere by hand | [Social media automation](https://kamanda.co.ke/system-social-automation/) |
-| Running a fleet of hire cars | [Msafara](https://github.com/Kgosi-Kamanda/msafara-fleet), a demo you can run |
+| Running a fleet of hire cars | [Msafara](https://kgosi-kamanda.github.io/msafara-fleet/), a live demo |
 | Taking bookings or payments online | Vehicle booking, under [private work](#selected-private-work) |
 | Collecting customer details in the field | Field activation, under [private work](#selected-private-work) |
 
@@ -70,8 +70,9 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 <br>
 
 1. [Try the live Boma report](https://kgosi-kamanda.github.io/boma-monitor/). It runs in your browser with sample data.
-2. [Read the source](https://github.com/Kgosi-Kamanda/boma-monitor). It is open under the MIT licence.
-3. See the decision behind each project under [private work](#selected-private-work).
+2. [Book a car on the Msafara board](https://kgosi-kamanda.github.io/msafara-fleet/), then try to book it twice.
+3. [Read the source](https://github.com/Kgosi-Kamanda/boma-monitor) for Boma or [for Msafara](https://github.com/Kgosi-Kamanda/msafara-fleet). Both are open under the MIT licence.
+4. See the decision behind each project under [private work](#selected-private-work).
 
 </details>
 
@@ -92,9 +93,9 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 
 </details>
 
-<a href="https://github.com/Kgosi-Kamanda/msafara-fleet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-msafara-dark.svg"><img src="assets/featured-msafara-light.svg" alt="Msafara, a fleet board for a car hire office, with bookings, handovers, insurance and service reminders." width="100%"></picture></a>
+<a href="https://kgosi-kamanda.github.io/msafara-fleet/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-msafara-dark.svg"><img src="assets/featured-msafara-light.svg" alt="Msafara, a fleet board for a car hire office, with bookings, handovers, insurance and service reminders. Open the live board." width="100%"></picture></a>
 
-**[Read the code](https://github.com/Kgosi-Kamanda/msafara-fleet)**. Msafara is Swahili for a convoy. The cars and customers are invented.
+**[Open the live board](https://kgosi-kamanda.github.io/msafara-fleet/)** or **[read the code](https://github.com/Kgosi-Kamanda/msafara-fleet)**. Msafara is Swahili for a convoy. The cars and customers are invented.
 
 <details>
 <summary><strong>What it refuses to do</strong></summary>
