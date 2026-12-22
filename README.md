@@ -104,15 +104,15 @@ Cards with an arrow open the full write-up.
 </p>
 
 <details>
-<summary><strong>What each system does and what it is built with</strong></summary>
+<summary><strong>How each one works, in three steps</strong></summary>
 <br>
 
-| System | What it does | Built with |
-| --- | --- | --- |
-| [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) | Brings WhatsApp, social media, email and app messages into one shared inbox, with a sales pipeline and response-time tracking. | React, Node.js, PostgreSQL |
-| [Stock price feed](https://kamanda.co.ke/system-sibk-nse-feed/) | Checks daily Nairobi Securities Exchange prices, keeps only Shariah-approved shares and publishes them to the bank's website. | WordPress, PHP, MySQL |
-| [Social media automation](https://kamanda.co.ke/system-social-automation/) | Publishes to Instagram, LinkedIn and a blog after one approval, then reports weekly on what worked. | n8n, Docker, ClickUp |
-| Fleet management | Shows which cars go out and come back each day, sets daily and seasonal prices, blocks off-road days and tracks bookings, payments and refunds. Staff run the daily work, but only the owner can send money back. | PHP, WordPress, MySQL |
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-messaging-dark.svg"><img src="assets/steps-messaging-light.svg" alt="Customer messaging: a message arrives from any app, reaches the right team with a deadline, and managers see what is late." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-stock-feed-dark.svg"><img src="assets/steps-stock-feed-light.svg" alt="Stock price feed: prices arrive each day, bad data and unapproved shares are dropped, and the rest goes live on the bank website." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-automation-dark.svg"><img src="assets/steps-automation-light.svg" alt="Social media automation: I approve a post once, it goes out on time to each channel, and results come back weekly." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-fleet-dark.svg"><img src="assets/steps-fleet-light.svg" alt="Fleet management: a car is booked and held, staff run the day, and only the owner signs off refunds." width="49%"></picture>
+</p>
 
 </details>
 
