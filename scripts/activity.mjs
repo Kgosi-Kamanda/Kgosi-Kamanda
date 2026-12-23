@@ -5,8 +5,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const glyphs = JSON.parse(readFileSync(new URL('./glyphs.json', import.meta.url)));
 const login = process.env.GITHUB_REPOSITORY_OWNER;
 const THEMES = {
-  dark: { card: '#24262b', line: '#3b3d44', floor: '#34363d', low: '#6b5420', acc: '#ffae00', text: '#edeae2', mut: '#a9a69f', shade: '#000000' },
-  light: { card: '#ece8dd', line: '#cdc7b8', floor: '#d9d3c4', low: '#dba39b', acc: '#b00505', text: '#191b1f', mut: '#5c5b58', shade: '#000000' },
+  dark: { card: '#0d0d10', line: '#34343b', floor: '#1f1f25', low: '#6b4a10', acc: '#ffae00', text: '#f1eee6', mut: '#c9c6be', shade: '#000000', glow: 0.2 },
+  light: { card: '#f6f3ea', line: '#cdc7b8', floor: '#e2dccd', low: '#f2cd86', acc: '#e89400', text: '#191b1f', mut: '#4a4945', shade: '#000000', glow: 0.22 },
 };
 
 async function calendar() {
@@ -98,7 +98,8 @@ function draw(cal, t) {
   const label = `${total} GitHub contributions in the 12 months to ${until}, on ${active} different days. Best day: ${best.contributionCount} contributions, on ${say(best.date, 'long')}.`;
   const css = '.w{animation:r .7s ease-out backwards}@keyframes r{from{opacity:.35;transform:translateY(10px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 540" width="1300" height="540" role="img" aria-label="${label}"><title>${label}</title><style>${css}</style>`
-    + `<rect x="1.5" y="1.5" width="1297" height="537" rx="25" fill="${t.card}" stroke="${t.line}" stroke-width="2"/>`
+    + `<defs><radialGradient id="g" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(700 190) scale(960 430)"><stop offset=".5" stop-color="${t.acc}" stop-opacity="0"/><stop offset="1" stop-color="${t.acc}" stop-opacity="${t.glow}"/></radialGradient></defs>`
+    + `<rect x="1.5" y="1.5" width="1297" height="537" rx="28" fill="${t.card}"/><rect x="1.5" y="1.5" width="1297" height="537" rx="28" fill="url(#g)" stroke="${t.line}" stroke-width="2"/>`
     + text(total, 36, 112, 84, 700, t.text)
     + text('contributions in 12 months', 38, 152, 24, 500, t.text)
     + text(`Active on ${active} days`, 1262, 440, 21, 400, t.mut, true)

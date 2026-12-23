@@ -33,24 +33,14 @@ I design how organisations look, then build the software that runs them. By day 
 
 ## What brings you here?
 
-Open the one that fits.
+<p align="center">
+  <a href="#brand-and-design-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-brand-dark.svg"><img src="assets/door-brand-light.svg" alt="I need a brand people remember. See the design work." width="32%"></picture></a>
+  <a href="#systems-i-have-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-system-dark.svg"><img src="assets/door-system-light.svg" alt="I need less manual work. See the systems." width="32%"></picture></a>
+  <a href="#try-something-i-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-code-dark.svg"><img src="assets/door-code-light.svg" alt="I want to see how you build. Try the live demos." width="32%"></picture></a>
+</p>
 
 <details>
-<summary><strong>I need a brand people remember</strong></summary>
-<br>
-
-Start with these three:
-
-- [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/), a corporate identity
-- [Elements](https://kamanda.co.ke/case-elements/), a theatre poster and campaign
-- [Sprout and Live Hope Foundation](https://kamanda.co.ke/case-sprout-live/), a brand identity
-
-Then see [all the case studies](https://kamanda.co.ke/work/) or [tell me about yours](https://kamanda.co.ke/#contact).
-
-</details>
-
-<details>
-<summary><strong>I need a system that replaces manual work</strong></summary>
+<summary><strong>Find the system that fits your problem</strong></summary>
 <br>
 
 | If your problem is | Look at |
@@ -62,17 +52,6 @@ Then see [all the case studies](https://kamanda.co.ke/work/) or [tell me about y
 | Collecting customer details in the field | Field activation, under [private work](#selected-private-work) |
 
 Then [describe the problem to me](https://kamanda.co.ke/#contact).
-
-</details>
-
-<details>
-<summary><strong>I want to see how you write code</strong></summary>
-<br>
-
-1. [Try the live Boma report](https://kgosi-kamanda.github.io/boma-monitor/). It runs in your browser with sample data.
-2. [Book a car on the Msafara board](https://kgosi-kamanda.github.io/msafara-fleet/), then try to book it twice.
-3. [Read the source](https://github.com/Kgosi-Kamanda/boma-monitor) for Boma or [for Msafara](https://github.com/Kgosi-Kamanda/msafara-fleet). Both are open under the MIT licence.
-4. See the decision behind each project under [private work](#selected-private-work).
 
 </details>
 
@@ -156,27 +135,18 @@ The source code is private because it belongs to the organisations that use it o
 
 ## Brand and design work
 
+Each one opens its case study.
+
 <p align="center">
-  <a href="https://kamanda.co.ke/case-adrf/"><img src="assets/work-adrf.svg" alt="Africa Diaspora Revival Fund: corporate identity" title="Africa Diaspora Revival Fund: corporate identity" width="32%"></a>
-  <a href="https://kamanda.co.ke/case-elements/"><img src="assets/work-elements.svg" alt="Elements: theatre poster and campaign" title="Elements: theatre poster and campaign" width="32%"></a>
-  <a href="https://kamanda.co.ke/case-sprout-live/"><img src="assets/work-sprout-live.svg" alt="Sprout and Live Hope Foundation: brand identity" title="Sprout and Live Hope Foundation: brand identity" width="32%"></a>
-  <a href="https://kamanda.co.ke/case-thinktube/"><img src="assets/work-thinktube.svg" alt="ThinkTube Africa: podcast platform, showing its Boomerang podcast" title="ThinkTube Africa: podcast platform, showing its Boomerang podcast" width="32%"></a>
-  <a href="https://kamanda.co.ke/case-coruscate/"><img src="assets/work-coruscate.svg" alt="Coruscate Consultancy: brand identity" title="Coruscate Consultancy: brand identity" width="32%"></a>
-  <a href="https://kamanda.co.ke/case-uwc/"><img src="assets/work-uwc.svg" alt="United Women's Council: gender advocacy communications" title="United Women's Council: gender advocacy communications" width="32%"></a>
+  <a href="https://kamanda.co.ke/case-adrf/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-adrf-dark.svg"><img src="assets/work-adrf-light.svg" alt="Africa Diaspora Revival Fund: corporate identity for seven ventures" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/case-elements/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-elements-dark.svg"><img src="assets/work-elements-light.svg" alt="Elements: theatre poster and campaign" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/case-sprout-live/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sprout-live-dark.svg"><img src="assets/work-sprout-live-light.svg" alt="Sprout and Live Hope Foundation: brand identity" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/case-thinktube/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-thinktube-dark.svg"><img src="assets/work-thinktube-light.svg" alt="ThinkTube Africa: podcast platform, pictured with its show Boomerang" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/case-coruscate/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-coruscate-dark.svg"><img src="assets/work-coruscate-light.svg" alt="Coruscate Consultancy: brand identity" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/case-uwc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-uwc-dark.svg"><img src="assets/work-uwc-light.svg" alt="United Women's Council: three years of gender advocacy communications" width="49%"></picture></a>
 </p>
 
-<details>
-<summary><strong>Project names and roles</strong></summary>
-<br>
-
-- [Africa Diaspora Revival Fund](https://kamanda.co.ke/case-adrf/): corporate identity for a family of seven ventures
-- [Elements](https://kamanda.co.ke/case-elements/): theatre poster and campaign
-- [Sprout and Live Hope Foundation](https://kamanda.co.ke/case-sprout-live/): brand identity
-- [ThinkTube Africa](https://kamanda.co.ke/case-thinktube/): podcast platform with more than six live-streamed events, pictured with its show Boomerang
-- [Coruscate Consultancy](https://kamanda.co.ke/case-coruscate/): brand identity
-- [United Women's Council](https://kamanda.co.ke/case-uwc/): gender advocacy communications over three years
-
-</details>
+[See all the case studies](https://kamanda.co.ke/work/).
 
 ## Languages and tools
 
