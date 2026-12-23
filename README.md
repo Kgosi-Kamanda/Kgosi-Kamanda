@@ -150,9 +150,9 @@ The source code is private because it belongs to the organisations that use it o
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="My GitHub contributions over the last 12 months as a 3D skyline: one tower a day, taller for busier days. Updated every Monday." width="100%"></picture>
+<a href="https://kgosi-kamanda.github.io/Kgosi-Kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="My GitHub contributions over the last 12 months as a 3D skyline: one tower a day, taller for busier days. Updated every Monday. Open the version you can turn." width="100%"></picture></a>
 
-Each tower is a day, and taller means busier. It redraws itself every Monday, and [the script is here](scripts/activity.mjs).
+**[Turn the city yourself](https://kgosi-kamanda.github.io/Kgosi-Kamanda/)** to see any day up close. Each tower is a day, and taller means busier. It redraws itself every Monday, and [the script is here](scripts/activity.mjs).
 
 ## Brand and design work
 
