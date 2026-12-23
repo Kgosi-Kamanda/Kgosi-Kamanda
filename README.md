@@ -164,7 +164,15 @@ Each one opens its case study.
 
 ## Languages and tools
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Languages: TypeScript, JavaScript, PHP, Python, SQL, HTML and CSS. Tools: React, Next.js, Node.js, FastAPI, WhatsApp, WordPress, PostgreSQL, MySQL, Docker, Cloudflare, n8n and ClickUp." width="100%"></picture>
+Coloured keys are languages I write. Plain ones are the tools around them.
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-web-dark.svg"><img src="assets/tools-web-light.svg" alt="Web apps: TypeScript, JavaScript, HTML and CSS, with React, Next.js and Node.js." width="63%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-data-dark.svg"><img src="assets/tools-data-light.svg" alt="SQL: PostgreSQL in 6 of the 11 systems above and MySQL in 3." width="35%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-wordpress-dark.svg"><img src="assets/tools-wordpress-light.svg" alt="WordPress and PHP, running 4 of the 11 systems above." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-python-dark.svg"><img src="assets/tools-python-light.svg" alt="Python and FastAPI, running field activation and billing." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-automation-dark.svg"><img src="assets/tools-automation-light.svg" alt="Automation and hosting: n8n, Docker, Cloudflare, WhatsApp and ClickUp." width="32.3%"></picture>
+</p>
 
 <br>
 
