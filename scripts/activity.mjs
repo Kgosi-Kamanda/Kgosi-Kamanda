@@ -1,4 +1,4 @@
-// Draws the activity panel from GitHub's own contribution calendar.
+// Draws the activity panel, and saves the data for docs/, from GitHub's own contribution calendar.
 // Run by .github/workflows/activity.yml. No dependencies.
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -109,4 +109,7 @@ function draw(cal, t) {
 
 const cal = process.env.SAMPLE ? JSON.parse(readFileSync(process.env.SAMPLE)) : await calendar();
 for (const [name, theme] of Object.entries(THEMES)) writeFileSync(new URL(`../assets/activity-${name}.svg`, import.meta.url), draw(cal, theme));
+// The same numbers for the interactive page in docs/.
+const all = cal.weeks.flatMap((w) => w.contributionDays);
+writeFileSync(new URL('../docs/activity.json', import.meta.url), JSON.stringify({ start: all[0].date, total: cal.totalContributions, counts: all.map((d) => d.contributionCount) }) + '\n');
 console.log(`${cal.totalContributions} contributions drawn`);

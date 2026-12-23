@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duke Kamanda: a year of building</title>
+<meta name="description" content="Twelve months of GitHub activity as a city you can turn. One tower a day, taller for busier days.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230b0b0d'/%3E%3Cpath d='M6 19v-6M12 19V9M18 19V4' stroke='%23ffae00' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><a href="https://github.com/Kgosi-Kamanda">Duke Kamanda</a><nav><a href="https://kamanda.co.ke">Portfolio</a><a href="https://kamanda.co.ke/#contact">Contact</a></nav></header>
+<main>
+  <h1>A year of building.</h1>
+  <p class="lead"><span id="total"></span> Each tower is one day.</p>
+  <div class="bar">
+    <fieldset class="seg"><legend class="sr">Shape</legend>
+      <label><input type="radio" name="shape" value="city" checked><span>City</span></label>
+      <label><input type="radio" name="shape" value="flat"><span>Flat</span></label></fieldset>
+    <fieldset class="dots"><legend class="sr">Colour</legend>
+      <label title="Amber"><input type="radio" name="colour" value="amber" checked><span class="amber"></span><b class="sr">Amber</b></label>
+      <label title="Red"><input type="radio" name="colour" value="red"><span class="red"></span><b class="sr">Red</b></label>
+      <label title="Green"><input type="radio" name="colour" value="green"><span class="green"></span><b class="sr">Green</b></label>
+      <label title="Blue"><input type="radio" name="colour" value="blue"><span class="blue"></span><b class="sr">Blue</b></label></fieldset>
+  </div>
+  <div class="stage"><canvas id="city" tabindex="0" role="application" aria-label="Contribution city. Use the arrow keys to move between days." aria-describedby="read"></canvas><div id="tip" hidden></div></div>
+  <p id="read" role="status" aria-live="polite">Drag to turn it. Tap or point at a tower, or use the arrow keys, to see the day.</p>
+  <dl id="stats"></dl>
+</main>
+<footer>Private work is counted, but not described. The numbers refresh every Monday. <a href="https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/tree/main/docs">How it is made</a></footer>
+</body>
+</html>
