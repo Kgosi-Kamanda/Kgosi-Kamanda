@@ -12,10 +12,10 @@ I design how organisations look, then build the software that runs them. By day 
 ## Results in numbers
 
 <p align="center">
-  <a href="https://kamanda.co.ke/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-search-dark.svg"><img src="assets/result-search-light.svg" alt="Up 40%: organic search traffic in 12 months for Salaam Microfinance Bank" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/case-thinktube/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-ranking-dark.svg"><img src="assets/result-ranking-light.svg" alt="Number 1 in Google for the target episode searches of ThinkTube Africa" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-branches-dark.svg"><img src="assets/result-branches-light.svg" alt="4 bank branches answering customers from one messaging system" width="49%"></picture></a>
-  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-tests-dark.svg"><img src="assets/result-tests-light.svg" alt="More than 700 automated tests across five projects" width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-search-dark.svg"><img src="assets/result-search-light.svg" alt="Up 40%: organic search traffic in 12 months for Salaam Microfinance Bank" width="63%"></picture></a>
+  <a href="https://kamanda.co.ke/case-thinktube/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-ranking-dark.svg"><img src="assets/result-ranking-light.svg" alt="Number 1 in Google for the target episode searches of ThinkTube Africa" width="35%"></picture></a>
+  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-branches-dark.svg"><img src="assets/result-branches-light.svg" alt="4 bank branches answering customers from one messaging system" width="35%"></picture></a>
+  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/result-tests-dark.svg"><img src="assets/result-tests-light.svg" alt="More than 700 automated tests across five projects" width="63%"></picture></a>
 </p>
 
 <details>
