@@ -34,9 +34,9 @@ I design how organisations look, then build the software that runs them. By day 
 ## What brings you here?
 
 <p align="center">
-  <a href="#brand-and-design-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-brand-dark.svg"><img src="assets/door-brand-light.svg" alt="I need a brand people remember. See the design work." width="32%"></picture></a>
-  <a href="#systems-i-have-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-system-dark.svg"><img src="assets/door-system-light.svg" alt="I need less manual work. See the systems." width="32%"></picture></a>
-  <a href="#try-something-i-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-code-dark.svg"><img src="assets/door-code-light.svg" alt="I want to see how you build. Try the live demos." width="32%"></picture></a>
+  <a href="#brand-and-design-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-brand-dark.svg"><img src="assets/door-brand-light.svg" alt="I need a brand people remember. See the design work." width="32.3%"></picture></a>
+  <a href="#systems-i-have-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-system-dark.svg"><img src="assets/door-system-light.svg" alt="I need less manual work. See the systems." width="32.3%"></picture></a>
+  <a href="#try-something-i-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-code-dark.svg"><img src="assets/door-code-light.svg" alt="I want to see how you build. Try the live demos." width="32.3%"></picture></a>
 </p>
 
 <details>
@@ -89,13 +89,13 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 
 ## Systems I have built
 
-Cards with an arrow open the full write-up.
+Arrows open the full write-up. The play button opens [Msafara](https://kgosi-kamanda.github.io/msafara-fleet/), a demo I built from scratch on the same idea.
 
 <p align="center">
-  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging system for Salaam Microfinance Bank. 8+ separate apps became one inbox." width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya. Rejects price jumps over 30%." width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation. 15 workflows, one approval." width="49%"></picture></a>
-  <a href="#selected-private-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-fleet-dark.svg"><img src="assets/system-fleet-light.svg" alt="Fleet management for a car hire company. Only the owner can refund." width="49%"></picture></a>
+  <a href="https://kamanda.co.ke/system-salaam-crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-messaging-dark.svg"><img src="assets/system-messaging-light.svg" alt="Customer messaging for Salaam Microfinance Bank. 8+ separate apps became one inbox. Read the write-up." width="63%"></picture></a>
+  <a href="https://kamanda.co.ke/system-sibk-nse-feed/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-stock-feed-dark.svg"><img src="assets/system-stock-feed-light.svg" alt="Stock price feed for Salaam Investment Bank Kenya. Rejects any price that jumps more than 30%. Read the write-up." width="35%"></picture></a>
+  <a href="https://kgosi-kamanda.github.io/msafara-fleet/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-fleet-dark.svg"><img src="assets/system-fleet-light.svg" alt="Fleet management for a car hire company. Only the owner can refund. Try Msafara, the public demo." width="35%"></picture></a>
+  <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation. 15 workflows, one approval. Read the write-up." width="63%"></picture></a>
 </p>
 
 <details>
@@ -113,19 +113,33 @@ Cards with an arrow open the full write-up.
 
 ## Selected private work
 
-These live in private repositories. Client names, data and code are left out, and the artwork is illustrative. The highlighted line on each card is the decision that shaped it.
+The line under each name is the decision that shaped it. Client names, data and code are left out, and the artwork is illustrative.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development. Messages never leave the phone." width="99%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation system for sales teams, in development. Keeps working with no signal." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking and payments for a car hire company. No car can be booked twice." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat and service desk for a financial services firm. When unsure, a person answers." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations platform for a sports club, pilot build. Nobody can change their own role." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations. One template for web page and PDF." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-portfolio-dark.svg"><img src="assets/private-portfolio-light.svg" alt="Portfolio platform for my own website. Refuses content with PHP code in it." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development. It reads bank messages, and they never leave the phone." width="63%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations for a sports club, pilot build. Nobody can change their own role." width="35%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation for sales teams, in development. Keeps working with no signal." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking for a car hire company. No car can be booked twice." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat for a financial services firm. When unsure, a person answers." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations. One template makes the web page and the PDF." width="35%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-portfolio-dark.svg"><img src="assets/private-portfolio-light.svg" alt="Portfolio platform for my own website. It publishes case studies, and refuses any that hide PHP code." width="63%"></picture>
 </p>
 
+<details>
+<summary><strong>What each one does</strong></summary>
+<br>
+
+- **Personal finance platform** reads bank and mobile money messages, keeps a double-entry ledger, and says plainly when a savings goal is out of reach.
+- **Club operations** covers classes, attendance, session balances and safeguarding records, with a login for each role.
+- **Field activation** lets agents sign up interested customers at events, then passes them to a branch to follow up.
+- **Vehicle booking** shows live availability, gives instant quotes and takes payment online.
+- **Website chat** answers common questions at once and sends everything else to the right team.
+- **Billing platform** makes quotations, invoices and receipts, and takes M-Pesa and card payments.
+- **Portfolio platform** pairs a hand-built theme with a plugin that adds case studies without touching the admin.
+
 The source code is private because it belongs to the organisations that use it or runs my own operations.
+
+</details>
 
 ## GitHub activity
 
