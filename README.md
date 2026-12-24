@@ -34,7 +34,7 @@ I design how organisations look, then build the software that runs them. By day 
 ## What brings you here?
 
 <p align="center">
-  <a href="#brand-and-design-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-brand-dark.svg"><img src="assets/door-brand-light.svg" alt="I need a brand people remember. See the design work." width="32.3%"></picture></a>
+  <a href="https://kamanda.co.ke/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-brand-dark.svg"><img src="assets/door-brand-light.svg" alt="I need a brand people remember. See the design work." width="32.3%"></picture></a>
   <a href="#systems-i-have-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-system-dark.svg"><img src="assets/door-system-light.svg" alt="I need less manual work. See the systems." width="32.3%"></picture></a>
   <a href="#try-something-i-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-code-dark.svg"><img src="assets/door-code-light.svg" alt="I want to see how you build. Try the live demos." width="32.3%"></picture></a>
 </p>
@@ -161,21 +161,6 @@ The source code is private because it belongs to the organisations that use it o
 <a href="https://kgosi-kamanda.github.io/Kgosi-Kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="My GitHub contributions over the last 12 months as a 3D skyline: one tower a day, taller for busier days. Updated every Monday. Open the version you can turn." width="100%"></picture></a>
 
 **[Turn the city yourself](https://kgosi-kamanda.github.io/Kgosi-Kamanda/)** to see any day up close. Each tower is a day, and taller means busier. It redraws itself every Monday, and [the script is here](scripts/activity.mjs).
-
-## Brand and design work
-
-Each one opens its case study.
-
-<p align="center">
-  <a href="https://kamanda.co.ke/case-adrf/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-adrf-dark.svg"><img src="assets/work-adrf-light.svg" alt="Africa Diaspora Revival Fund: corporate identity for seven ventures" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/case-elements/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-elements-dark.svg"><img src="assets/work-elements-light.svg" alt="Elements: theatre poster and campaign" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/case-sprout-live/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sprout-live-dark.svg"><img src="assets/work-sprout-live-light.svg" alt="Sprout and Live Hope Foundation: brand identity" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/case-thinktube/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-thinktube-dark.svg"><img src="assets/work-thinktube-light.svg" alt="ThinkTube Africa: podcast platform, pictured with its show Boomerang" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/case-coruscate/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-coruscate-dark.svg"><img src="assets/work-coruscate-light.svg" alt="Coruscate Consultancy: brand identity" width="49%"></picture></a>
-  <a href="https://kamanda.co.ke/case-uwc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-uwc-dark.svg"><img src="assets/work-uwc-light.svg" alt="United Women's Council: three years of gender advocacy communications" width="49%"></picture></a>
-</p>
-
-[See all the case studies](https://kamanda.co.ke/work/).
 
 ## Languages and tools
 
