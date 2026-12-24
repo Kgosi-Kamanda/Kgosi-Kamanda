@@ -160,8 +160,16 @@ The source code is private because it belongs to the organisations that use it o
 
 Three small pieces of code from the public projects above. Each one prevents a mistake that costs a business money or trust.
 
-<details open>
-<summary><strong>Two customers, one car</strong></summary>
+<p align="center">
+  <a href="https://github.com/Kgosi-Kamanda/msafara-fleet/blob/5d5dfc7323e1ce3be04838ccd155403e82f9939f/docs/core/availability.mjs#L25-L26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-booking-dark.svg"><img src="assets/code-booking-light.svg" alt="Msafara: a second booking is refused while the first car is late or being cleaned, then accepted." width="32.3%"></picture></a>
+  <a href="https://github.com/Kgosi-Kamanda/boma-monitor/blob/0e9d3b257375770b3794d396cdfa818ed9d269e8/src/checks/probes.mjs#L48-L52"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-leak-dark.svg"><img src="assets/code-leak-light.svg" alt="Boma: two addresses both answer 200 OK. One is only a homepage, the other holds a password and raises the alarm." width="32.3%"></picture></a>
+  <a href="https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/blob/6d0c146cb0b5d52964f99a8cc12430d7112f6578/docs/inbox/shift.mjs#L20-L26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-rule-dark.svg"><img src="assets/code-rule-light.svg" alt="Baraza: a message mentions both a charge and an order, so two teams fit and a person decides." width="32.3%"></picture></a>
+</p>
+
+The tiles open the code on GitHub. Or read it right here:
+
+<details>
+<summary><strong>Two hires, one car</strong></summary>
 <br>
 
 Most booking bugs come from comparing dates and forgetting two things: a late car is still out, and somebody has to clean it.
@@ -218,30 +226,7 @@ You can break this one yourself in [Baraza](https://kgosi-kamanda.github.io/Kgos
 
 </details>
 
-### How Boma decides to wake me up
-
-```mermaid
-flowchart LR
-  A([Every 5 minutes]) --> B{Does the<br>site answer?}
-  B -- Yes --> R[(Record it,<br>stay quiet)]
-  B -- No --> C[Wait 5 seconds,<br>ask again]
-  C --> D{Answers now?}
-  D -- Yes --> R
-  D -- No --> E{Second failed<br>check in a row?}
-  E -- No --> R
-  E -- Yes --> F[Alert my phone, once]
-  F --> G[Answers again:<br>send the all-clear]
-  classDef step fill:#1d2b4f,stroke:#5b8cff,color:#f1eee6
-  classDef ask fill:#4a3408,stroke:#ffae00,color:#f1eee6
-  classDef alarm fill:#5a1f1c,stroke:#ff4d45,color:#f1eee6
-  classDef good fill:#12452b,stroke:#2fcf7b,color:#f1eee6
-  class A,C step
-  class B,D,E ask
-  class F alarm
-  class R,G good
-```
-
-It runs [on Cloudflare](https://github.com/Kgosi-Kamanda/boma-monitor/blob/0e9d3b257375770b3794d396cdfa818ed9d269e8/worker/src/index.js), so it keeps watching while my own computer sleeps.
+<a href="https://github.com/Kgosi-Kamanda/boma-monitor/blob/0e9d3b257375770b3794d396cdfa818ed9d269e8/worker/src/index.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-alarm-dark.svg"><img src="assets/code-alarm-light.svg" alt="How Boma decides to wake me up. Every five minutes it asks whether the site answers. If not, it waits five seconds and asks again. One failed check is recorded quietly. A second failed check in a row alerts my phone once, and an all-clear follows when the site answers again." width="100%"></picture></a>
 
 The tests run on GitHub with every change:
 
