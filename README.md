@@ -156,6 +156,99 @@ The source code is private because it belongs to the organisations that use it o
 
 </details>
 
+## Code worth opening
+
+Three small pieces of code from the public projects above. Each one prevents a mistake that costs a business money or trust.
+
+<details open>
+<summary><strong>Two customers, one car</strong></summary>
+<br>
+
+Most booking bugs come from comparing dates and forgetting two things: a late car is still out, and somebody has to clean it.
+
+```js
+export function heldUntil(booking, now) {
+  return booking.status === 'out' ? Math.max(minutes(booking.to), minutes(now)) : minutes(booking.to);
+}
+
+// ... further down, where every booking is checked
+const clash = state.bookings.find((b) => b.id !== ignoreId && b.carId === carId && holdsCar(b)
+  && start < heldUntil(b, now) + turnaroundMinutes && end + turnaroundMinutes > minutes(b.from));
+```
+
+The form, the quote and the final save all ask this same question, so they can never disagree. [See it in place](https://github.com/Kgosi-Kamanda/msafara-fleet/blob/5d5dfc7323e1ce3be04838ccd155403e82f9939f/docs/core/availability.mjs#L25-L26) or [read the test that proves it](https://github.com/Kgosi-Kamanda/msafara-fleet/blob/5d5dfc7323e1ce3be04838ccd155403e82f9939f/test/fleet.test.mjs#L45).
+
+</details>
+
+<details>
+<summary><strong>Is that a leak, or just a polite homepage?</strong></summary>
+<br>
+
+Many servers answer "200 OK" for any address, so a status code proves nothing. Boma raises the alarm only when the file really looks like a list of secrets.
+
+```js
+{
+  id: 'env', label: 'environment file', severity: 'red', paths: ['/.env', '/.env.production', '/.env.local'],
+  confirm: (r) => ok200(r) && !isHtml(r) && /^\s*[A-Z][A-Z0-9_]{2,}\s*=/m.test(r.text),
+  why: 'It holds the site\'s passwords and API keys in plain text.',
+},
+```
+
+A monitor that cries wolf gets muted, and then it is worth nothing. [See it in place](https://github.com/Kgosi-Kamanda/boma-monitor/blob/0e9d3b257375770b3794d396cdfa818ed9d269e8/src/checks/probes.mjs#L48-L52) or [read the test that proves it](https://github.com/Kgosi-Kamanda/boma-monitor/blob/0e9d3b257375770b3794d396cdfa818ed9d269e8/test/sites-extra.test.mjs#L38).
+
+</details>
+
+<details>
+<summary><strong>A rule that knows when to stay quiet</strong></summary>
+<br>
+
+"I was charged for an order I cancelled" fits two teams. Picking one is a coin toss with somebody's money, so the rule steps back and a person decides.
+
+```js
+export function sorter(lists) {
+  const tests = lists.map((list) => (list.length ? new RegExp(list.map(word).join('|'), 'iu') : null));
+  return (text) => {
+    const hits = tests.flatMap((t, team) => (t?.test(text) ? [team] : []));
+    return hits.length === 1 ? hits[0] : null;
+  };
+}
+```
+
+You can break this one yourself in [Baraza](https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/), where you write the words. [See it in place](https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/blob/6d0c146cb0b5d52964f99a8cc12430d7112f6578/docs/inbox/shift.mjs#L20-L26) or [read the test that proves it](https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/blob/6d0c146cb0b5d52964f99a8cc12430d7112f6578/scripts/inbox.test.mjs#L46).
+
+</details>
+
+### How Boma decides to wake me up
+
+```mermaid
+flowchart LR
+  A([Every 5 minutes]) --> B{Does the<br>site answer?}
+  B -- Yes --> R[(Record it,<br>stay quiet)]
+  B -- No --> C[Wait 5 seconds,<br>ask again]
+  C --> D{Answers now?}
+  D -- Yes --> R
+  D -- No --> E{Second failed<br>check in a row?}
+  E -- No --> R
+  E -- Yes --> F[Alert my phone, once]
+  F --> G[Answers again:<br>send the all-clear]
+  classDef step fill:#1d2b4f,stroke:#5b8cff,color:#f1eee6
+  classDef ask fill:#4a3408,stroke:#ffae00,color:#f1eee6
+  classDef alarm fill:#5a1f1c,stroke:#ff4d45,color:#f1eee6
+  classDef good fill:#12452b,stroke:#2fcf7b,color:#f1eee6
+  class A,C step
+  class B,D,E ask
+  class F alarm
+  class R,G good
+```
+
+It runs [on Cloudflare](https://github.com/Kgosi-Kamanda/boma-monitor/blob/0e9d3b257375770b3794d396cdfa818ed9d269e8/worker/src/index.js), so it keeps watching while my own computer sleeps.
+
+The tests run on GitHub with every change:
+
+Msafara [![Msafara tests](https://github.com/Kgosi-Kamanda/msafara-fleet/actions/workflows/test.yml/badge.svg)](https://github.com/Kgosi-Kamanda/msafara-fleet/actions/workflows/test.yml)
+Boma [![Boma tests](https://github.com/Kgosi-Kamanda/boma-monitor/actions/workflows/test.yml/badge.svg)](https://github.com/Kgosi-Kamanda/boma-monitor/actions/workflows/test.yml)
+Baraza [![Baraza tests](https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/actions/workflows/test.yml/badge.svg)](https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/actions/workflows/test.yml)
+
 ## GitHub activity
 
 <a href="https://kgosi-kamanda.github.io/Kgosi-Kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="My GitHub contributions over the last 12 months as a 3D skyline: one tower a day, taller for busier days. Updated every Monday. Open the version you can turn." width="100%"></picture></a>
