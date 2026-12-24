@@ -45,7 +45,7 @@ I design how organisations look, then build the software that runs them. By day 
 
 | If your problem is | Look at |
 | --- | --- |
-| Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/) |
+| Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/), or [try the idea](https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/) |
 | Posting the same thing everywhere by hand | [Social media automation](https://kamanda.co.ke/system-social-automation/) |
 | Running a fleet of hire cars | [Msafara](https://kgosi-kamanda.github.io/msafara-fleet/), a live demo |
 | Taking bookings or payments online | Vehicle booking, under [private work](#selected-private-work) |
@@ -56,6 +56,10 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 </details>
 
 ## Try something I built
+
+<a href="https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-baraza-dark.svg"><img src="assets/featured-baraza-light.svg" alt="Baraza, a one-minute demo. Sixteen customers, five apps, one inbox: get every message to the right team in time. Play it." width="100%"></picture></a>
+
+**[Play it now](https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/)** or **[read the code](docs/inbox)**. Baraza is Swahili for a public meeting where people come to be heard. The shop and its customers are invented.
 
 <a href="https://kgosi-kamanda.github.io/boma-monitor/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-boma-dark.svg"><img src="assets/featured-boma-light.svg" alt="Boma, a tool that checks websites, domains and code. Open the live report." width="100%"></picture></a>
 
