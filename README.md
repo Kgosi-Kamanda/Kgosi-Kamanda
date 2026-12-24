@@ -57,9 +57,20 @@ Then [describe the problem to me](https://kamanda.co.ke/#contact).
 
 ## Try something I built
 
-<a href="https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-baraza-dark.svg"><img src="assets/featured-baraza-light.svg" alt="Baraza, a one-minute demo. Sixteen customers, five apps, one inbox: get every message to the right team in time. Play it." width="100%"></picture></a>
+<a href="https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-baraza-dark.svg"><img src="assets/featured-baraza-light.svg" alt="Baraza, a one-minute demo. Sixteen customers, five apps, one inbox: survive the rush by hand, let the rules help, then write your own. Play it." width="100%"></picture></a>
 
 **[Play it now](https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/)** or **[read the code](docs/inbox)**. Baraza is Swahili for a public meeting where people come to be heard. The shop and its customers are invented.
+
+<details>
+<summary><strong>What it shows</strong></summary>
+<br>
+
+- **A rush beats a careful person.** At three seconds a message, somebody always waits too long.
+- **Good rules know when to stay quiet.** Mine sort 11 of every 16 messages and hand the other 5 to a person.
+- **Your own rules can mislead.** You write them against yesterday's messages, then run them on customers they have never met.
+- **A manager needs to see who waited.** Every shift ends with a chart of each customer's wait.
+
+</details>
 
 <a href="https://kgosi-kamanda.github.io/boma-monitor/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/featured-boma-dark.svg"><img src="assets/featured-boma-light.svg" alt="Boma, a tool that checks websites, domains and code. Open the live report." width="100%"></picture></a>
 

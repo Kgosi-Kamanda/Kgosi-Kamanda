@@ -1,49 +1,83 @@
 // One shift at an invented shop's front desk. No page attached, so it can be tested.
+import { CHANNELS, NAMES, POOL } from './messages.mjs';
+
 export const TEAMS = ['Orders', 'Payments', 'Deliveries', 'Manager'];
-export const LIMIT = 15; // seconds to reach the right team
-export const PENALTY = 4; // seconds lost when a team sends a message back
-const GAP = 3.6; // seconds between messages
+export const TOTAL = 16;
+export const LIMIT = 12; // seconds to reach the right team
+export const PENALTY = 3; // seconds lost when a team sends a message back
 const AUTO = 0.7; // seconds a rule takes
+// Quiet, then a rush, then quiet again.
+const gap = (i) => (i < 4 ? 3.2 : i < 12 ? 1.5 : 2.6);
+// Each shift is equally hard: per team, how many clear messages and how many unclear ones.
+const MIX = [[4, 0], [3, 1], [3, 1], [1, 3]];
 
-export const MESSAGES = [
-  ['WhatsApp', 'Achieng', 'Do you have the blue kettle in stock?', 0],
-  ['Email', 'Brian', 'Can I change my order from two chairs to three?', 0],
-  ['Instagram', 'Wanjiru', 'How much is the reading lamp?', 0],
-  ['Facebook', 'Otieno', 'Is the grey sofa still available?', 0],
-  ['WhatsApp', 'Halima', 'I paid, but the app still says pending.', 1],
-  ['Email', 'Kevin', 'Please send me a receipt for yesterday.', 1],
-  ['X', 'Naliaka', 'I was charged twice for one lamp.', 1],
-  ['WhatsApp', 'Mutua', 'Nimelipa mara mbili, tafadhali nisaidie.', 1, 'I have paid twice, please help me.'],
-  ['Facebook', 'Zainab', 'Where is my parcel? It was due on Monday.', 2],
-  ['WhatsApp', 'Kiprono', 'Can the driver come after five?', 2],
-  ['Instagram', 'Moraa', 'The rider went to the wrong gate.', 2],
-  ['WhatsApp', 'Juma', 'Mzigo wangu uko wapi?', 2, 'Where is my parcel?'],
-  ['X', 'Atieno', 'Someone asked for my PIN and said they work for you.', 3],
-  ['Facebook', 'Karanja', 'This is my third message. Nobody answers.', 3],
-  ['Email', 'Nduta', 'The shelf broke and my son was nearly hurt.', 3],
-  ['Email', 'Omar', 'I am a reporter. Who can I speak to?', 3],
-].map(([channel, name, text, team, english], id) => ({ id, channel, name, text, team, english }));
+const word = (w) => `(?<![\\p{L}\\p{N}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`;
 
-const RULES = [/\b(in stock|order|how much|available)\b/i, /\b(paid|receipt|charged)\b/i, /\b(parcel|driver|rider)\b/i, /\bPIN\b/];
+/** Turns "paid, receipt" into a list of words, dropping blanks and repeats. */
+export const words = (line) => [...new Set(line.split(',').map((w) => w.trim().toLowerCase()).filter(Boolean))].slice(0, 20);
 
-/** The team a message clearly belongs to, or null when the rules are unsure. */
-export function sort(text) {
-  const hits = RULES.flatMap((rule, team) => (rule.test(text) ? [team] : []));
-  return hits.length === 1 ? hits[0] : null;
+/** Builds a sorter from one list of words per team. It returns a team, or null when none or several fit. */
+export function sorter(lists) {
+  const tests = lists.map((list) => (list.length ? new RegExp(list.map(word).join('|'), 'iu') : null));
+  return (text) => {
+    const hits = tests.flatMap((t, team) => (t?.test(text) ? [team] : []));
+    return hits.length === 1 ? hits[0] : null;
+  };
 }
 
-export function begin({ rules = false, clock = true, random = Math.random } = {}) {
-  const order = [...MESSAGES];
-  for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
-  return { rules, clock, now: 0, coming: order.map((m, i) => ({ ...m, at: 0.4 + i * GAP })), open: [], done: [], over: false };
+export const MY_RULES = [
+  'in stock, order, how much, available, size, colour',
+  'paid, receipt, charged, refund, invoice, payment, m-pesa',
+  'parcel, driver, rider, deliver, delivered, arrived',
+  'pin, scam, lawyer',
+];
+export const STARTER_RULES = ['order, how much', 'paid, receipt', 'parcel', 'pin'];
+export const mySort = sorter(MY_RULES.map(words));
+
+/** Repeatable random numbers, so a challenge link brings the same customers. */
+export function dice(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function shuffle(list, random) {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }
+  return out;
 }
 
-const finish = (s, m, how) => {
+export function begin({ rules = null, clock = true, seed = 1 } = {}) {
+  const random = dice(seed);
+  const picked = MIX.flatMap(([clear, unclear], team) => {
+    const mine = shuffle(POOL.filter((m) => m.team === team), random);
+    return [...mine.filter((m) => mySort(m.text) !== null).slice(0, clear), ...mine.filter((m) => mySort(m.text) === null).slice(0, unclear)];
+  });
+  const names = shuffle(NAMES, random);
+  let at = 0.4;
+  const coming = shuffle(picked, random).map((m, id) => {
+    const one = { ...m, id, name: names[id], channel: CHANNELS[Math.floor(random() * CHANNELS.length)], at };
+    at += gap(id);
+    return one;
+  });
+  return { rules, clock, seed, now: 0, coming, open: [], done: [], over: false };
+}
+
+function finish(s, m, how) {
   s.open.splice(s.open.indexOf(m), 1);
   s.done.push({ ...m, how, waited: s.now - m.at });
   s.over = !s.open.length && !s.coming.length;
   return { type: how, message: m };
-};
+}
+function sendBack(s, m, team, byRule) {
+  m.sentBack++;
+  m.due -= PENALTY;
+  if (byRule) { m.rule = null; m.misled = true; }
+  return { type: 'back', message: m, team, byRule };
+}
 
 /** Moves time on and returns what happened. */
 export function tick(s, seconds) {
@@ -51,16 +85,18 @@ export function tick(s, seconds) {
   if (s.over) return events;
   s.now += seconds;
   // With the clock off, the next message comes when the desk is clear.
-  if (!s.clock && !s.open.length && s.coming.length) s.coming.forEach((m, i) => { m.at = s.now + i * GAP; });
+  if (!s.clock && !s.open.length && s.coming.length) s.coming[0].at = s.now;
   while (s.coming.length && s.coming[0].at <= s.now && (s.clock || !s.open.length)) {
-    const m = { ...s.coming.shift(), sentBack: 0 };
+    const m = { ...s.coming.shift(), sentBack: 0, misled: false };
     m.due = m.at + LIMIT;
-    m.rule = s.rules ? sort(m.text) : null;
+    m.rule = s.rules ? s.rules(m.text) : null;
     s.open.push(m);
     events.push({ type: 'new', message: m });
   }
   for (const m of [...s.open]) {
-    if (m.rule !== null) { if (s.now - m.at >= AUTO) events.push(finish(s, m, 'rule')); } else if (s.clock && s.now >= m.due) events.push(finish(s, m, 'late'));
+    if (m.rule !== null) {
+      if (s.now - m.at >= AUTO) events.push(m.rule === m.team ? finish(s, m, 'rule') : sendBack(s, m, m.rule, true));
+    } else if (s.clock && s.now >= m.due) events.push(finish(s, m, 'late'));
   }
   return events;
 }
@@ -69,21 +105,26 @@ export function tick(s, seconds) {
 export function send(s, id, team) {
   const m = s.open.find((x) => x.id === id && x.rule === null);
   if (!m || s.over) return null;
-  if (m.team === team) return finish(s, m, 'you');
-  m.sentBack++;
-  m.due -= PENALTY;
-  return { type: 'back', message: m, team };
+  return m.team === team ? finish(s, m, 'you') : sendBack(s, m, team, false);
 }
 
 export function score(s) {
-  const met = s.done.filter((m) => m.how !== 'late');
+  const count = (f) => s.done.filter(f).length;
   return {
-    total: MESSAGES.length,
-    met: met.length,
-    late: s.done.length - met.length,
-    byRule: s.done.filter((m) => m.how === 'rule').length,
-    byYou: s.done.filter((m) => m.how === 'you').length,
+    late: count((m) => m.how === 'late'),
+    met: count((m) => m.how !== 'late'),
+    byRule: count((m) => m.how === 'rule'),
+    toYou: count((m) => m.how !== 'rule'),
+    misled: count((m) => m.misled),
     sentBack: s.done.reduce((n, m) => n + m.sentBack, 0),
     wait: s.done.reduce((n, m) => n + m.waited, 0) / (s.done.length || 1),
   };
+}
+
+/** A challenge link carries the shift and the score to beat, and nothing else. */
+export const toLink = (seed, met, wait) => `#${seed.toString(36)}.${met}.${Math.round(wait * 10)}`;
+export function fromLink(hash) {
+  const m = /^#([0-9a-z]{1,6})\.(\d{1,2})\.(\d{1,3})$/.exec(hash);
+  if (!m || Number(m[2]) > TOTAL) return null;
+  return { seed: parseInt(m[1], 36), met: Number(m[2]), wait: Number(m[3]) / 10 };
 }

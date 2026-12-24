@@ -3,8 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Baraza: run the inbox for one minute</title>
-<meta name="description" content="Sixteen customers, five apps, one inbox. Get every message to the right team in time, then try it again with the rules on.">
+<title>Baraza: can you keep up with the inbox?</title>
+<meta name="description" content="Sixteen customers, five apps, one inbox. Survive the rush by hand, let the rules help, then write your own.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Can you keep up with the inbox?">
+<meta property="og:description" content="Sixteen customers, five apps, one inbox. Survive the rush by hand, let the rules help, then write your own.">
+<meta property="og:url" content="https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/">
+<meta property="og:image" content="https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230b0b0d'/%3E%3Cpath d='M5 7h14v8H11l-4 3v-3H5z' fill='%232fcf7b'/%3E%3C/svg%3E">
@@ -15,25 +23,42 @@
 <header><a href="https://github.com/Kgosi-Kamanda">Duke Kamanda</a><a href="https://kamanda.co.ke/#contact">Contact</a></header>
 <main>
   <section id="intro">
-    <p class="tag">Baraza, a one-minute demo</p>
+    <p class="tag" id="dare">Baraza, a one-minute demo</p>
     <h1>Can you keep up with the inbox?</h1>
-    <p class="lead">Sixteen customers write to a shop from five apps. Send each message to the right team before its time runs out. Then do it again with the rules on.</p>
-    <div class="go"><button class="main" data-start="hand">Start the shift</button><label><input type="checkbox" id="calm"> Take the clock off</label></div>
+    <p class="lead">Sixteen customers write to a shop from five apps. Send each message to the right team before its time runs out. It starts slowly. Then comes the rush.</p>
+    <div class="go"><button class="main" id="begin">Start the shift</button><button id="skip">Skip to the rules</button></div>
+    <label><input type="checkbox" id="calm"> Take the clock off</label>
     <p class="small">The shop, the customers and their messages are invented. Nothing you do here is saved or sent.</p>
   </section>
+
   <section id="desk" hidden aria-label="The shift">
     <div class="top"><p id="mode"></p><p id="count"></p></div>
-    <ol id="queue" aria-label="Messages waiting"></ol>
-    <p id="quiet">Waiting for the next message.</p>
+    <div id="space"><ol id="queue" aria-label="Messages waiting"></ol><p id="quiet">Waiting for the next message.</p></div>
     <div id="teams" role="group" aria-label="Send the highlighted message to"></div>
     <p id="say" role="status" aria-live="polite"></p>
   </section>
+
   <section id="end" hidden>
     <h2 id="verdict" tabindex="-1"></h2>
     <p class="lead" id="lesson"></p>
+    <div class="go"><button class="main" id="next"></button><button id="again">Same again</button><button id="dareyou">Challenge a friend</button></div>
+    <p id="shared" role="status"></p>
     <div id="table"></div>
-    <div class="go"><button class="main" id="next"></button><button id="other"></button></div>
-    <p class="small">I built a full system on this idea for a bank with four branches. <a href="https://kamanda.co.ke/system-salaam-crm/">Read how it works</a>. This demo was written from scratch and shares none of its code or data.</p>
+    <h3>What a manager would see</h3>
+    <div id="chart"></div>
+    <p class="key"><span class="you">Sorted by you</span><span class="auto">Sorted by a rule</span><span class="late">Too late</span></p>
+    <p id="worst"></p>
+    <p class="small">I built a full system on this idea for a bank with four branches. <a href="https://kamanda.co.ke/system-salaam-crm/">Read how it works</a>, or <a href="https://kamanda.co.ke/#contact">tell me how customers reach you today</a>. This demo was written from scratch and shares none of its code or data.</p>
+  </section>
+
+  <section id="rules" hidden>
+    <h2 id="rulehead" tabindex="-1">Write your own rules</h2>
+    <p class="lead">Give each team the words that belong to it, with commas between them. A message that fits one team goes there. If it fits none, or two, it comes to you.</p>
+    <div class="split">
+      <form id="form"></form>
+      <div><h3>Tried on yesterday's messages</h3><p id="tally" role="status"></p><ul id="tries"></ul></div>
+    </div>
+    <div class="go"><button class="main" id="run">Run them on new customers</button><button id="reset">Start the words over</button></div>
   </section>
 </main>
 <footer><i>Baraza</i> is Swahili for a public meeting where people come to be heard. <a href="https://github.com/Kgosi-Kamanda/Kgosi-Kamanda/tree/main/docs/inbox">Read the code</a></footer>
