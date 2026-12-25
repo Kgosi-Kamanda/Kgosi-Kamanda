@@ -1,4 +1,4 @@
-<a href="https://kamanda.co.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Duke Kamanda, brand and systems architect in Nairobi, Kenya. Let's make them look twice." width="100%"></picture></a>
+<a href="https://kamanda.co.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Duke Kamanda, head of marketing who builds software, in Nairobi, Kenya. Let's stop doing it by hand." width="100%"></picture></a>
 
 <p align="center">
   <a href="https://kamanda.co.ke"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" alt="Portfolio" height="44"></picture></a>
@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/duke-kamanda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
 </p>
 
-I design how organisations look, then build the software that runs them. By day I lead marketing and communication operations at Salaam Microfinance Bank Kenya.
+By day I lead marketing and communication operations at Salaam Microfinance Bank Kenya. I also build the software that takes the repetitive work out of jobs like mine.
 
 ## Results in numbers
 
