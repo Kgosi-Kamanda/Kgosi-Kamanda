@@ -34,7 +34,7 @@ By day I lead marketing and communication operations at Salaam Microfinance Bank
 ## What brings you here?
 
 <p align="center">
-  <a href="https://kamanda.co.ke/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-brand-dark.svg"><img src="assets/door-brand-light.svg" alt="I need a brand people remember. See the design work." width="32.3%"></picture></a>
+  <a href="https://kamanda.co.ke/case-thinktube/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-found-dark.svg"><img src="assets/door-found-light.svg" alt="I need more people to find us. See how I did it, in the ThinkTube case study." width="32.3%"></picture></a>
   <a href="#systems-i-have-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-system-dark.svg"><img src="assets/door-system-light.svg" alt="I need less manual work. See the systems." width="32.3%"></picture></a>
   <a href="#try-something-i-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/door-code-dark.svg"><img src="assets/door-code-light.svg" alt="I want to see how you build. Try the live demos." width="32.3%"></picture></a>
 </p>
