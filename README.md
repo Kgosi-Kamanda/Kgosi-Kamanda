@@ -47,8 +47,7 @@ I design how organisations look, then build the software that runs them. By day 
 | --- | --- |
 | Customer messages scattered across apps | [Customer messaging](https://kamanda.co.ke/system-salaam-crm/), or [try the idea](https://kgosi-kamanda.github.io/Kgosi-Kamanda/inbox/) |
 | Posting the same thing everywhere by hand | [Social media automation](https://kamanda.co.ke/system-social-automation/) |
-| Running a fleet of hire cars | [Msafara](https://kgosi-kamanda.github.io/msafara-fleet/), a live demo |
-| Taking bookings or payments online | Vehicle booking, under [private work](#selected-private-work) |
+| Taking bookings, or running a fleet of hire cars | [Msafara](https://kgosi-kamanda.github.io/msafara-fleet/), a live demo |
 | Collecting customer details in the field | Field activation, under [private work](#selected-private-work) |
 
 Then [describe the problem to me](https://kamanda.co.ke/#contact).
@@ -120,11 +119,8 @@ The line under each name is the decision that shaped it. Client names, data and 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-finance-dark.svg"><img src="assets/private-finance-light.svg" alt="Personal finance platform, in development. It reads bank messages, and they never leave the phone." width="63%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-club-dark.svg"><img src="assets/private-club-light.svg" alt="Club operations for a sports club, pilot build. Nobody can change their own role." width="35%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation for sales teams, in development. Keeps working with no signal." width="32.3%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-booking-dark.svg"><img src="assets/private-booking-light.svg" alt="Vehicle booking for a car hire company. No car can be booked twice." width="32.3%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat for a financial services firm. When unsure, a person answers." width="32.3%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-billing-dark.svg"><img src="assets/private-billing-light.svg" alt="Billing platform for my own operations. One template makes the web page and the PDF." width="35%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-portfolio-dark.svg"><img src="assets/private-portfolio-light.svg" alt="Portfolio platform for my own website. It publishes case studies, and refuses any that hide PHP code." width="63%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-field-dark.svg"><img src="assets/private-field-light.svg" alt="Field activation for sales teams, in development. Keeps working with no signal." width="35%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-chat-dark.svg"><img src="assets/private-chat-light.svg" alt="Website chat for a financial services firm. It answers the easy questions, and when unsure, a person does." width="63%"></picture>
 </p>
 
 <details>
@@ -134,12 +130,9 @@ The line under each name is the decision that shaped it. Client names, data and 
 - **Personal finance platform** reads bank and mobile money messages, keeps a double-entry ledger, and says plainly when a savings goal is out of reach.
 - **Club operations** covers classes, attendance, session balances and safeguarding records, with a login for each role.
 - **Field activation** lets agents sign up interested customers at events, then passes them to a branch to follow up.
-- **Vehicle booking** shows live availability, gives instant quotes and takes payment online.
 - **Website chat** answers common questions at once and sends everything else to the right team.
-- **Billing platform** makes quotations, invoices and receipts, and takes M-Pesa and card payments.
-- **Portfolio platform** pairs a hand-built theme with a plugin that adds case studies without touching the admin.
 
-The source code is private because it belongs to the organisations that use it or runs my own operations.
+The source code is private because it belongs to the organisations that use it, or is still in development.
 
 </details>
 
@@ -233,9 +226,9 @@ Coloured keys are languages I write. Plain ones are the tools around them.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-web-dark.svg"><img src="assets/tools-web-light.svg" alt="Web apps: TypeScript, JavaScript, HTML and CSS, with React, Next.js and Node.js." width="63%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-data-dark.svg"><img src="assets/tools-data-light.svg" alt="SQL: PostgreSQL in 6 of the 11 systems above and MySQL in 3." width="35%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-wordpress-dark.svg"><img src="assets/tools-wordpress-light.svg" alt="WordPress and PHP, running 4 of the 11 systems above." width="32.3%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-python-dark.svg"><img src="assets/tools-python-light.svg" alt="Python and FastAPI, running field activation and billing." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-data-dark.svg"><img src="assets/tools-data-light.svg" alt="SQL: PostgreSQL in 5 of the 8 systems above and MySQL in 2." width="35%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-wordpress-dark.svg"><img src="assets/tools-wordpress-light.svg" alt="WordPress and PHP, running the stock feed and the fleet system." width="32.3%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-python-dark.svg"><img src="assets/tools-python-light.svg" alt="Python and FastAPI, running field activation and my own invoices." width="32.3%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-automation-dark.svg"><img src="assets/tools-automation-light.svg" alt="Automation and hosting: n8n, Docker, Cloudflare, WhatsApp and ClickUp." width="32.3%"></picture>
 </p>
 
