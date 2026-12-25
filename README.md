@@ -113,19 +113,6 @@ Arrows open the full write-up. The play button opens [Msafara](https://kgosi-kam
   <a href="https://kamanda.co.ke/system-social-automation/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/system-automation-dark.svg"><img src="assets/system-automation-light.svg" alt="Self-hosted social media automation. 15 workflows, one approval. Read the write-up." width="63%"></picture></a>
 </p>
 
-<details>
-<summary><strong>How each one works, in three steps</strong></summary>
-<br>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-messaging-dark.svg"><img src="assets/steps-messaging-light.svg" alt="Customer messaging: a message arrives from any app, reaches the right team with a deadline, and managers see what is late." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-stock-feed-dark.svg"><img src="assets/steps-stock-feed-light.svg" alt="Stock price feed: prices arrive each day, bad data and unapproved shares are dropped, and the rest goes live on the bank website." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-automation-dark.svg"><img src="assets/steps-automation-light.svg" alt="Social media automation: I approve a post once, it goes out on time to each channel, and results come back weekly." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/steps-fleet-dark.svg"><img src="assets/steps-fleet-light.svg" alt="Fleet management: a car is booked and held, staff run the day, and only the owner signs off refunds." width="49%"></picture>
-</p>
-
-</details>
-
 ## Selected private work
 
 The line under each name is the decision that shaped it. Client names, data and code are left out, and the artwork is illustrative.
